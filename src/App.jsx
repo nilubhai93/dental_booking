@@ -263,7 +263,7 @@ function PlaceholderPage({ title, icon, desc }) {
 
 export default function App() {
   return (
-    <Router>
+    <Router basename="/dental_booking">
       <AuthProvider>
         <AppRoutes />
       </AuthProvider>
